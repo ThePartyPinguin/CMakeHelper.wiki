@@ -54,7 +54,7 @@ This json has to be compliant with the included [schema](https://github.com/TheP
   "platform": {
     "win32": {
       "binary": {
-        "name": "neo.runtime.windows",
+        "name": "project.binary.name.windows",
         "useTargetSubSystem": true
       },
       "compileDefinitions": [
@@ -89,7 +89,7 @@ This json has to be compliant with the included [schema](https://github.com/TheP
     },
     "unix": {
       "binary": {
-        "name": "neo.runtime.windows",
+        "name": "project.binary.name.unix",
         "useTargetSubSystem": true
       },
       "compileDefinitions": [
@@ -124,7 +124,7 @@ This json has to be compliant with the included [schema](https://github.com/TheP
     },
     "apple": {
       "binary": {
-        "name": "neo.runtime.windows",
+        "name": "project.binary.name.apple",
         "useTargetSubSystem": true
       },
       "compileDefinitions": [
